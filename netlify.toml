@@ -1,0 +1,13 @@
+[build]
+  command = "npm run check"
+  publish = "."
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+
+[[redirects]]
+  from = "/goal"
+  to = "/index.html"
+  status = 200

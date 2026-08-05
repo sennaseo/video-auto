@@ -1,0 +1,21 @@
+{
+  "name": "sikbifit",
+  "version": "1.0.0",
+  "description": "식비핏 - 월 식비 예산 계산기와 장보기 체크리스트 생성기",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "check": "node scripts/check.js"
+  },
+  "keywords": [
+    "식비 계산기",
+    "생활비 계산기",
+    "장보기 체크리스트",
+    "자취 식비",
+    "가계부"
+  ],
+  "author": "",
+  "license": "MIT"
+}
